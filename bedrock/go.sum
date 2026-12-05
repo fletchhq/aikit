@@ -10,5 +10,3 @@ github.com/aws/aws-sdk-go-v2/service/bedrockruntime v1.64.3 h1:ExLM1L75mASup3WUx
 github.com/aws/aws-sdk-go-v2/service/bedrockruntime v1.64.3/go.mod h1:qWZ3OPd5S8DcQWxI3uWDB5MrdFnZRJW+dcpPFlBe12U=
 github.com/aws/smithy-go v1.28.11 h1:2aArhkXe0dFld6IFMlaVy47SbSdU/ZGbDaE7X2DjZkI=
 github.com/aws/smithy-go v1.28.11/go.mod h1:YE2RhdIuDbA5E5bTdciG9KrW3+TiEONeUWCqxX9i1Fc=
-github.com/fletchhq/aikit v0.0.0-20261205121909-ca0700ec99ca h1:JeiS6OFGih6Mf630tumHUjmCttia8ajIX3tdTAmKPIs=
-github.com/fletchhq/aikit v0.0.0-20261205121909-ca0700ec99ca/go.mod h1:2AkZ47ElO9zE6cT7xPWTdntY0Ei/sogKAwx4/8mbDu0=

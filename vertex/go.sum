@@ -1,8 +1,4 @@
 cloud.google.com/go/compute/metadata v0.3.0 h1:Tz+eQXMEqDIKRsmY3cHTL6FVaynIjX2QxYC4trgAKZc=
 cloud.google.com/go/compute/metadata v0.3.0/go.mod h1:zFmK7XCadkQkj6TtorcaGlCW1hT1fIilQDwofLpJ20k=
-github.com/fletchhq/aikit v0.0.0-20261205121909-ca0700ec99ca h1:JeiS6OFGih6Mf630tumHUjmCttia8ajIX3tdTAmKPIs=
-github.com/fletchhq/aikit v0.0.0-20261205121909-ca0700ec99ca/go.mod h1:2AkZ47ElO9zE6cT7xPWTdntY0Ei/sogKAwx4/8mbDu0=
-github.com/fletchhq/aikit/gemini v0.0.0-20261205122012-8368264c0466 h1:PAM8x8sgFazJp6qXC2HKhweYjaFldwUQ/CCxZv6yASU=
-github.com/fletchhq/aikit/gemini v0.0.0-20261205122012-8368264c0466/go.mod h1:bY5lnivHcbgOBLsM0V3gECy3MP/1IHI7ol8AJtttqc0=
 golang.org/x/oauth2 v0.38.0 h1:uW7XQbcu1eoiQS7uMJvLOjPMl04bTbmY1VeRPxvbspI=
 golang.org/x/oauth2 v0.38.0/go.mod h1:IxwZNxUULJmpBFf9K/9NTMSIfZZuvuTy1gGxhigP/58=

@@ -3,8 +3,8 @@ module github.com/fletchhq/aikit/vertex
 go 1.27
 
 require (
-	github.com/fletchhq/aikit v0.0.0-20261205121909-ca0700ec99ca
-	github.com/fletchhq/aikit/gemini v0.0.0-20261205122012-8368264c0466
+	github.com/fletchhq/aikit v0.1.0
+	github.com/fletchhq/aikit/gemini v0.1.0
 	golang.org/x/oauth2 v0.38.0
 )
 

@@ -1,8 +1,8 @@
-github.com/fletchhq/fletch/audit v0.2.1-0.20261205130124-ef193bd5a716 h1:4JR8ryaWA4FsEcQmhgKSG6tyoc2xdJvLqSyxnOYCa5U=
-github.com/fletchhq/fletch/audit v0.2.1-0.20261205130124-ef193bd5a716/go.mod h1:ohTA+qwZ1FxBNZgs50tTlWwULMmxVdqmJnKnTI7qHMY=
-github.com/fletchhq/fletch/cli v0.2.1-0.20261205130124-ef193bd5a716 h1:GNJxKAL4xSc6Hi359sLZQ2pz1otFSJ+mdl0+VR+6cjw=
-github.com/fletchhq/fletch/cli v0.2.1-0.20261205130124-ef193bd5a716/go.mod h1:oKSdSxPiTIwbD4B9hcK9fGmkFdAfKdbcF9MIAznCIQw=
-github.com/fletchhq/fletch/pubsub v0.2.1-0.20261205130124-ef193bd5a716 h1:boXPPASRSGjNjjvmYcoCc3mIgbF7gODkCajiSUhmAYQ=
-github.com/fletchhq/fletch/pubsub v0.2.1-0.20261205130124-ef193bd5a716/go.mod h1:0ecpL8bF2246FjtpcimMV/hST+LSzPH6AsSoED7G5ac=
-github.com/fletchhq/fletch/quiver v0.2.1-0.20261205130124-ef193bd5a716 h1:Q92yEcCpETIsyhwl9+088AbkVegF6qG5BQnBwE/oMxI=
-github.com/fletchhq/fletch/quiver v0.2.1-0.20261205130124-ef193bd5a716/go.mod h1:7ePADCuzwFec+jsgDS2Fz5xlJupbjs6IieOEp5vIfaU=
+github.com/fletchhq/fletch/audit v0.3.0 h1:AdeMW3zhcjrtQ4RHOskUwrKIQdZFA9VvYJ+TOH+wPiQ=
+github.com/fletchhq/fletch/audit v0.3.0/go.mod h1:ohTA+qwZ1FxBNZgs50tTlWwULMmxVdqmJnKnTI7qHMY=
+github.com/fletchhq/fletch/cli v0.3.0 h1:qVmEf5qW6T5T+7MUkPLRX1mgsDniZShmXDPPbGaZjUU=
+github.com/fletchhq/fletch/cli v0.3.0/go.mod h1:oKSdSxPiTIwbD4B9hcK9fGmkFdAfKdbcF9MIAznCIQw=
+github.com/fletchhq/fletch/pubsub v0.3.0 h1:7DXb5yFUCq0AbjX7+qw1Z/ufRp1gjLpS/gUS3ElJBYA=
+github.com/fletchhq/fletch/pubsub v0.3.0/go.mod h1:0ecpL8bF2246FjtpcimMV/hST+LSzPH6AsSoED7G5ac=
+github.com/fletchhq/fletch/quiver v0.3.0 h1:bmru6g8nqo23AsdQXK8pDS85dgLKGIvPM6A8m/nK3X4=
+github.com/fletchhq/fletch/quiver v0.3.0/go.mod h1:7ePADCuzwFec+jsgDS2Fz5xlJupbjs6IieOEp5vIfaU=

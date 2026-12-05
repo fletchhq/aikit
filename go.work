@@ -15,3 +15,19 @@ use (
 	./openai
 	./vertex
 )
+
+replace (
+	github.com/fletchhq/aikit v0.1.0 => .
+	github.com/fletchhq/aikit/agent v0.1.0 => ./agent
+	github.com/fletchhq/aikit/anthropic v0.1.0 => ./anthropic
+	github.com/fletchhq/aikit/bedrock v0.1.0 => ./bedrock
+	github.com/fletchhq/aikit/converse v0.1.0 => ./converse
+	github.com/fletchhq/aikit/gemini v0.1.0 => ./gemini
+	github.com/fletchhq/aikit/live v0.1.0 => ./live
+	github.com/fletchhq/aikit/mcp v0.1.0 => ./mcp
+	github.com/fletchhq/aikit/mcp/conformance v0.1.0 => ./mcp/conformance
+	github.com/fletchhq/aikit/nock v0.1.0 => ./nock
+	github.com/fletchhq/aikit/obs v0.1.0 => ./obs
+	github.com/fletchhq/aikit/openai v0.1.0 => ./openai
+	github.com/fletchhq/aikit/vertex v0.1.0 => ./vertex
+)

@@ -1,7 +1,3 @@
-github.com/fletchhq/aikit v0.0.0-20261205121909-ca0700ec99ca h1:JeiS6OFGih6Mf630tumHUjmCttia8ajIX3tdTAmKPIs=
-github.com/fletchhq/aikit v0.0.0-20261205121909-ca0700ec99ca/go.mod h1:2AkZ47ElO9zE6cT7xPWTdntY0Ei/sogKAwx4/8mbDu0=
-github.com/fletchhq/aikit/mcp v0.0.0-20261205121909-ca0700ec99ca h1:SSCDq5zbQwe5x5ZJ1G9uagSd0gWQAPOLPUGCcWVWyQA=
-github.com/fletchhq/aikit/mcp v0.0.0-20261205121909-ca0700ec99ca/go.mod h1:v9QZWx6zrFpiYdVue6z3FHthE3HiGt1B7X4SoXQA6p4=
 github.com/golang-jwt/jwt/v5 v5.3.1 h1:kYf81DTWFe7t+1VvL7eS+jKFVWaUnK9cB1qbwn63YCY=
 github.com/golang-jwt/jwt/v5 v5.3.1/go.mod h1:fxCRLWMO43lRc8nhHWY6LGqRcf+1gQWArsqaEUEa5bE=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
