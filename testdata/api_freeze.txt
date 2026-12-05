@@ -1,0 +1,575 @@
+aikit: const CacheHistory CachePolicy = 4
+aikit: const CacheSystem CachePolicy = 1
+aikit: const CacheTools CachePolicy = 2
+aikit: const DefaultToolSearchThreshold untyped int = 20
+aikit: const FinishApproval FinishReason = "approval"
+aikit: const FinishContentFilter FinishReason = "content_filter"
+aikit: const FinishLength FinishReason = "length"
+aikit: const FinishOther FinishReason = "other"
+aikit: const FinishStop FinishReason = "stop"
+aikit: const FinishToolCalls FinishReason = "tool_calls"
+aikit: const NoticeApproval NoticeKind = "approval_requested"
+aikit: const NoticeApprovalResolved NoticeKind = "approval_resolved"
+aikit: const NoticeFailover NoticeKind = "failover"
+aikit: const NoticeGuardrail NoticeKind = "guardrail"
+aikit: const NoticeRepair NoticeKind = "repair"
+aikit: const NoticeStopped NoticeKind = "stopped"
+aikit: const OpGenerateObject untyped string = "generate_object"
+aikit: const OpGenerateText untyped string = "generate_text"
+aikit: const OpStreamObject untyped string = "stream_object"
+aikit: const OpStreamText untyped string = "stream_text"
+aikit: const RedactObserver RedactScope = 1
+aikit: const RedactPrompt RedactScope = 0
+aikit: const RoleAssistant Role = "assistant"
+aikit: const RoleSystem Role = "system"
+aikit: const RoleTool Role = "tool"
+aikit: const RoleUser Role = "user"
+aikit: const SearchToolsName untyped string = "search_tools"
+aikit: const SimilaritySearchName untyped string = "similarity_search"
+aikit: const ToolAuto ToolChoice = ""
+aikit: const ToolNone ToolChoice = "none"
+aikit: const ToolRequired ToolChoice = "required"
+aikit: field ApprovalDecision.Approved bool
+aikit: field ApprovalDecision.Args encoding/json.RawMessage
+aikit: field ApprovalDecision.Reason string
+aikit: field ApprovalRequest.Args encoding/json.RawMessage
+aikit: field ApprovalRequest.ID string
+aikit: field ApprovalRequest.Tool string
+aikit: field ApprovalRequested.Request ApprovalRequest
+aikit: field Audio.Data []byte
+aikit: field Audio.MIMEType string
+aikit: field EmbedConfig.Dimensions int
+aikit: field EmbedConfig.Task string
+aikit: field Embeddings.Usage Usage
+aikit: field Embeddings.Vectors [][]float32
+aikit: field FailoverEvent.Err error
+aikit: field FailoverEvent.From string
+aikit: field FailoverEvent.To string
+aikit: field File.Data []byte
+aikit: field File.FileID string
+aikit: field File.MIMEType string
+aikit: field File.Name string
+aikit: field File.URL string
+aikit: field Filter.Key string
+aikit: field Filter.Value string
+aikit: field Finish.Response *Response
+aikit: field GeneratedImage.Data []byte
+aikit: field GeneratedImage.MIMEType string
+aikit: field GeneratedImage.RevisedPrompt string
+aikit: field GuardrailError.Name string
+aikit: field GuardrailError.Reason string
+aikit: field GuardrailError.Stage string
+aikit: field Image.Data []byte
+aikit: field Image.MIMEType string
+aikit: field Image.URL string
+aikit: field ImagePrompt.Prompt string
+aikit: field ImagePrompt.Quality string
+aikit: field ImagePrompt.Size string
+aikit: field Message.Parts []Part
+aikit: field Message.Role Role
+aikit: field Notice.Approval *ApprovalRequest
+aikit: field Notice.Approved bool
+aikit: field Notice.Err error
+aikit: field Notice.From string
+aikit: field Notice.Kind NoticeKind
+aikit: field Notice.Reason string
+aikit: field Notice.RunID string
+aikit: field Notice.Step int
+aikit: field Notice.To string
+aikit: field Partial.Done bool
+aikit: field Partial.Response *Response
+aikit: field Partial.Text string
+aikit: field Partial.Value T
+aikit: field Price.CacheRead float64
+aikit: field Price.CacheWrite float64
+aikit: field Price.Input float64
+aikit: field Price.Output float64
+aikit: field ProviderError.Code string
+aikit: field ProviderError.Err error
+aikit: field ProviderError.Message string
+aikit: field ProviderError.Model string
+aikit: field ProviderError.Provider string
+aikit: field ProviderError.RetryAfter time.Duration
+aikit: field ProviderError.Status int
+aikit: field Ranked.Index int
+aikit: field Ranked.Score float64
+aikit: field Reasoning.Redacted string
+aikit: field Reasoning.Signature string
+aikit: field Reasoning.Text string
+aikit: field ReasoningDelta.Text string
+aikit: field ReasoningOptions.BudgetTokens int
+aikit: field ReasoningOptions.Effort string
+aikit: field Request.Cache CachePolicy
+aikit: field Request.DeferTools bool
+aikit: field Request.MaxTokens int
+aikit: field Request.Messages []Message
+aikit: field Request.Output *schema.Schema
+aikit: field Request.Provider map[string]map[string]any
+aikit: field Request.Reasoning *ReasoningOptions
+aikit: field Request.System string
+aikit: field Request.Temperature *float64
+aikit: field Request.ToolChoice ToolChoice
+aikit: field Request.Tools []Tool
+aikit: field Response.Approvals []ApprovalRequest
+aikit: field Response.FinishReason FinishReason
+aikit: field Response.Message Message
+aikit: field Response.Raw encoding/json.RawMessage
+aikit: field Response.Steps []StepResult
+aikit: field Response.Usage Usage
+aikit: field RunEnd.Duration time.Duration
+aikit: field RunEnd.Err error
+aikit: field RunEnd.FinishReason FinishReason
+aikit: field RunEnd.Output string
+aikit: field RunEnd.Steps int
+aikit: field RunEnd.Usage Usage
+aikit: field RunInfo.Meta map[string]string
+aikit: field RunInfo.Model string
+aikit: field RunInfo.Operation string
+aikit: field RunInfo.Provider string
+aikit: field RunInfo.RunID string
+aikit: field RunInfo.Start time.Time
+aikit: field SchemaError.Err error
+aikit: field SchemaError.Problems []schema.Problem
+aikit: field SchemaError.Schema string
+aikit: field SchemaError.Text string
+aikit: field SimilarDoc.ID string `json:"id"`
+aikit: field SimilarDoc.Meta map[string]string `json:"meta,omitempty"`
+aikit: field SimilarDoc.Score float64 `json:"score"`
+aikit: field SimilarDoc.Text string `json:"text"`
+aikit: field SpeechConfig.Format string
+aikit: field SpeechConfig.Instructions string
+aikit: field SpeechConfig.Voice string
+aikit: field Step.History []StepResult
+aikit: field Step.Index int
+aikit: field Step.Meta map[string]string
+aikit: field Step.Model Model
+aikit: field Step.Request *Request
+aikit: field Step.Usage Usage
+aikit: field StepEnd.Duration time.Duration
+aikit: field StepEnd.Err error
+aikit: field StepEnd.FinishReason FinishReason
+aikit: field StepEnd.Model string
+aikit: field StepEnd.Output *Message
+aikit: field StepEnd.Provider string
+aikit: field StepEnd.Usage Usage
+aikit: field StepFinish.Step StepResult
+aikit: field StepInfo.Index int
+aikit: field StepInfo.MaxTokens int
+aikit: field StepInfo.Messages []Message
+aikit: field StepInfo.Meta map[string]string
+aikit: field StepInfo.Model string
+aikit: field StepInfo.Provider string
+aikit: field StepInfo.RunID string
+aikit: field StepInfo.System string
+aikit: field StepInfo.Temperature *float64
+aikit: field StepInfo.Tools []string
+aikit: field StepResult.Duration time.Duration
+aikit: field StepResult.FinishReason FinishReason
+aikit: field StepResult.Index int
+aikit: field StepResult.Message Message
+aikit: field StepResult.Model string
+aikit: field StepResult.Provider string
+aikit: field StepResult.ToolResults []ToolResult
+aikit: field StepResult.Usage Usage
+aikit: field Text.Text string
+aikit: field TextDelta.Text string
+aikit: field ToolCall.Args encoding/json.RawMessage
+aikit: field ToolCall.Hosted bool
+aikit: field ToolCall.ID string
+aikit: field ToolCall.Name string
+aikit: field ToolCall.Signature string
+aikit: field ToolCallDelta.Args string
+aikit: field ToolCallDelta.ID string
+aikit: field ToolCallEnd.Call ToolCall
+aikit: field ToolCallError.Args encoding/json.RawMessage
+aikit: field ToolCallError.Err error
+aikit: field ToolCallError.Tool string
+aikit: field ToolCallStart.ID string
+aikit: field ToolCallStart.Name string
+aikit: field ToolEnd.Duration time.Duration
+aikit: field ToolEnd.Err error
+aikit: field ToolEnd.IsError bool
+aikit: field ToolEnd.Output encoding/json.RawMessage
+aikit: field ToolInfo.Args encoding/json.RawMessage
+aikit: field ToolInfo.CallID string
+aikit: field ToolInfo.Name string
+aikit: field ToolInfo.RunID string
+aikit: field ToolInfo.Step int
+aikit: field ToolResult.CallID string
+aikit: field ToolResult.IsError bool
+aikit: field ToolResult.Name string
+aikit: field ToolResult.Output encoding/json.RawMessage
+aikit: field TranscribeConfig.Filename string
+aikit: field TranscribeConfig.Language string
+aikit: field TranscribeConfig.Prompt string
+aikit: field Transcript.Language string
+aikit: field Transcript.Text string
+aikit: field Usage.CacheRead int
+aikit: field Usage.CacheWrite int
+aikit: field Usage.Input int
+aikit: field Usage.Output int
+aikit: field Usage.Reasoning int
+aikit: field VectorDoc.ID string
+aikit: field VectorDoc.Meta map[string]string
+aikit: field VectorDoc.Text string
+aikit: field VectorDoc.Vector []float32
+aikit: field VectorHit embeds VectorDoc
+aikit: field VectorHit.Score float64
+aikit: func Assistant(string, ...Part) Message
+aikit: func Budget(...Limit) Middleware
+aikit: func Collect(iter.Seq2[Event, error]) (*Response, error)
+aikit: func Deferred() ToolOption
+aikit: func Destructive() ToolOption
+aikit: func Failover(Model, ...Model) Model
+aikit: func Failoverable(error) bool
+aikit: func GenerateObject[T any](context.Context, Model, Prompt, ...Option) (T, *Response, error)
+aikit: func GenerateText(context.Context, Model, Prompt, ...Option) (*Response, error)
+aikit: func Guard(...Guardrail) Middleware
+aikit: func MaxCost(float64, Pricing) Limit
+aikit: func MaxInputTokens(int) Limit
+aikit: func MaxSteps(int) Limit
+aikit: func MaxTotalTokens(int) Limit
+aikit: func NewEmbedConfig(...EmbedOption) EmbedConfig
+aikit: func NewSpeechConfig(...SpeechOption) SpeechConfig
+aikit: func NewTool[In any, Out any](string, string, func(context.Context, In) (Out, error), ...ToolOption) *TypedTool[In, Out]
+aikit: func NewTranscribeConfig(...TranscribeOption) TranscribeConfig
+aikit: func ReadOnly() ToolOption
+aikit: func Redact(Redactor, RedactScope) Middleware
+aikit: func RequireApproval(...func(context.Context, any) bool) ToolOption
+aikit: func RouteModel(func(*Step) Model) Middleware
+aikit: func SimilaritySearch(VectorStore, Embedder, string, int) Tool
+aikit: func StatusError(string, string, int, net/http.Header, string, string) *ProviderError
+aikit: func Stop(string) error
+aikit: func StreamObject[T any](context.Context, Model, Prompt, ...Option) iter.Seq2[Partial[T], error]
+aikit: func StreamText(context.Context, Model, Prompt, ...Option) iter.Seq2[Event, error]
+aikit: func System(string) Message
+aikit: func ToolMessage(...ToolResult) Message
+aikit: func ToolTimeout(time.Duration) ToolOption
+aikit: func Tools(...Tool) (*Toolset, error)
+aikit: func User(string, ...Part) Message
+aikit: func WithApprover(Approver) Option
+aikit: func WithAudioFormat(string) SpeechOption
+aikit: func WithCache(CachePolicy) Option
+aikit: func WithContentCapture() Option
+aikit: func WithDimensions(int) EmbedOption
+aikit: func WithEmbedTask(string) EmbedOption
+aikit: func WithFilename(string) TranscribeOption
+aikit: func WithLanguage(string) TranscribeOption
+aikit: func WithMaxSteps(int) Option
+aikit: func WithMaxTokens(int) Option
+aikit: func WithMeta(map[string]string) Option
+aikit: func WithMiddleware(...Middleware) Option
+aikit: func WithObserver(Observer) Option
+aikit: func WithProviderOptions(string, map[string]any) Option
+aikit: func WithReasoning(ReasoningOptions) Option
+aikit: func WithRepair(int) Option
+aikit: func WithSpeechInstructions(string) SpeechOption
+aikit: func WithSystem(string) Option
+aikit: func WithTemperature(float64) Option
+aikit: func WithToolChoice(ToolChoice) Option
+aikit: func WithToolSearchThreshold(int) Option
+aikit: func WithTools(...Tool) Option
+aikit: func WithVoice(string) SpeechOption
+aikit: imethod Approver.Approve(context.Context, ApprovalRequest) (ApprovalDecision, error)
+aikit: imethod Embedder.Embed(context.Context, []string, ...EmbedOption) (Embeddings, error)
+aikit: imethod Event.isEvent()
+aikit: imethod Guardrail.CheckInput(context.Context, []Message) error
+aikit: imethod Guardrail.CheckOutput(context.Context, *StepResult) error
+aikit: imethod HostedTool embeds Tool
+aikit: imethod HostedTool.Call(context.Context, encoding/json.RawMessage) (encoding/json.RawMessage, error)
+aikit: imethod HostedTool.Description() string
+aikit: imethod HostedTool.HostedBy() string
+aikit: imethod HostedTool.InputSchema() encoding/json.RawMessage
+aikit: imethod HostedTool.Name() string
+aikit: imethod ImageGenerator.GenerateImage(context.Context, ImagePrompt) (*GeneratedImage, error)
+aikit: imethod Model.Generate(context.Context, *Request) (*Response, error)
+aikit: imethod Model.ID() string
+aikit: imethod Model.Provider() string
+aikit: imethod Model.Stream(context.Context, *Request) iter.Seq2[Event, error]
+aikit: imethod Named.Name() string
+aikit: imethod NativeToolSearch.NativeToolSearch() bool
+aikit: imethod Observer.Notice(context.Context, Notice)
+aikit: imethod Observer.StartRun(context.Context, RunInfo) (context.Context, func(RunEnd))
+aikit: imethod Observer.StartStep(context.Context, StepInfo) (context.Context, func(StepEnd))
+aikit: imethod Observer.StartTool(context.Context, ToolInfo) (context.Context, func(ToolEnd))
+aikit: imethod Part.isPart()
+aikit: imethod Prompt.promptMessages() []Message
+aikit: imethod Redactor.Redact(context.Context, string) string
+aikit: imethod Reranker.Rerank(context.Context, string, []string, int) ([]Ranked, error)
+aikit: imethod SpeechGenerator.Speak(context.Context, string, ...SpeechOption) (io.ReadCloser, error)
+aikit: imethod Tool.Call(context.Context, encoding/json.RawMessage) (encoding/json.RawMessage, error)
+aikit: imethod Tool.Description() string
+aikit: imethod Tool.InputSchema() encoding/json.RawMessage
+aikit: imethod Tool.Name() string
+aikit: imethod ToolAnnotated.Destructive() bool
+aikit: imethod ToolAnnotated.ReadOnly() bool
+aikit: imethod ToolApproval.NeedsApproval(context.Context, encoding/json.RawMessage) bool
+aikit: imethod ToolAuthorizer.Authorize(context.Context) error
+aikit: imethod ToolCallGuardrail.CheckToolCall(context.Context, ToolCall) error
+aikit: imethod ToolDeferred.Deferred() bool
+aikit: imethod ToolOutputSchema.OutputSchema() encoding/json.RawMessage
+aikit: imethod Transcriber.Transcribe(context.Context, io.Reader, ...TranscribeOption) (*Transcript, error)
+aikit: imethod VectorStore.Delete(context.Context, string, ...string) error
+aikit: imethod VectorStore.Query(context.Context, string, []float32, int, ...Filter) ([]VectorHit, error)
+aikit: imethod VectorStore.Upsert(context.Context, string, ...VectorDoc) error
+aikit: method (*GuardrailError) Error() string
+aikit: method (*ProviderError) Error() string
+aikit: method (*ProviderError) Unwrap() error
+aikit: method (*Request) Clone() *Request
+aikit: method (*Response) Text() string
+aikit: method (*Response) ToolCalls() []ToolCall
+aikit: method (*SchemaError) Error() string
+aikit: method (*SchemaError) Unwrap() error
+aikit: method (*ToolCallError) Error() string
+aikit: method (*ToolCallError) Unwrap() error
+aikit: method (*Toolset) Deferred() []Tool
+aikit: method (*Toolset) Lookup(string) (Tool, bool)
+aikit: method (*Toolset) Tools() []Tool
+aikit: method (*TypedTool) Call(context.Context, encoding/json.RawMessage) (encoding/json.RawMessage, error)
+aikit: method (*TypedTool) Deferred() bool
+aikit: method (*TypedTool) Description() string
+aikit: method (*TypedTool) Destructive() bool
+aikit: method (*TypedTool) InputSchema() encoding/json.RawMessage
+aikit: method (*TypedTool) Name() string
+aikit: method (*TypedTool) NeedsApproval(context.Context, encoding/json.RawMessage) bool
+aikit: method (*TypedTool) OutputSchema() encoding/json.RawMessage
+aikit: method (*TypedTool) ReadOnly() bool
+aikit: method (ApproverFunc) Approve(context.Context, ApprovalRequest) (ApprovalDecision, error)
+aikit: method (Message) Text() string
+aikit: method (Message) ToolCalls() []ToolCall
+aikit: method (Pricing) Cost(string, Usage) (float64, bool)
+aikit: method (RedactorFunc) Redact(context.Context, string) string
+aikit: method (Usage) Add(Usage) Usage
+aikit: method (Usage) Total() int
+aikit: type ApprovalDecision struct
+aikit: type ApprovalRequest struct
+aikit: type ApprovalRequested struct
+aikit: type Approver interface
+aikit: type ApproverFunc func(context.Context, ApprovalRequest) (ApprovalDecision, error)
+aikit: type Audio struct
+aikit: type CachePolicy uint8
+aikit: type EmbedConfig struct
+aikit: type EmbedOption func(*EmbedConfig)
+aikit: type Embedder interface
+aikit: type Embeddings struct
+aikit: type Event interface
+aikit: type FailoverEvent struct
+aikit: type File struct
+aikit: type Filter struct
+aikit: type Finish struct
+aikit: type FinishReason string
+aikit: type GeneratedImage struct
+aikit: type Guardrail interface
+aikit: type GuardrailError struct
+aikit: type HostedTool interface
+aikit: type Image struct
+aikit: type ImageGenerator interface
+aikit: type ImagePrompt struct
+aikit: type Limit func(*Step) error
+aikit: type Message struct
+aikit: type Messages []Message
+aikit: type Middleware func(StepFunc) StepFunc
+aikit: type Model interface
+aikit: type Named interface
+aikit: type NativeToolSearch interface
+aikit: type Notice struct
+aikit: type NoticeKind string
+aikit: type Observer interface
+aikit: type Option func(*config)
+aikit: type Part interface
+aikit: type Partial[T any] struct
+aikit: type Price struct
+aikit: type Pricing map[string]Price
+aikit: type Prompt interface
+aikit: type ProviderError struct
+aikit: type Ranked struct
+aikit: type Reasoning struct
+aikit: type ReasoningDelta struct
+aikit: type ReasoningOptions struct
+aikit: type RedactScope uint8
+aikit: type Redactor interface
+aikit: type RedactorFunc func(context.Context, string) string
+aikit: type Request struct
+aikit: type Reranker interface
+aikit: type Response struct
+aikit: type Role string
+aikit: type RunEnd struct
+aikit: type RunInfo struct
+aikit: type SchemaError struct
+aikit: type SimilarDoc struct
+aikit: type SpeechConfig struct
+aikit: type SpeechGenerator interface
+aikit: type SpeechOption func(*SpeechConfig)
+aikit: type Step struct
+aikit: type StepEnd struct
+aikit: type StepFinish struct
+aikit: type StepFunc func(context.Context, *Step) (*StepResult, error)
+aikit: type StepInfo struct
+aikit: type StepResult struct
+aikit: type Text struct
+aikit: type TextDelta struct
+aikit: type Tool interface
+aikit: type ToolAnnotated interface
+aikit: type ToolApproval interface
+aikit: type ToolAuthorizer interface
+aikit: type ToolCall struct
+aikit: type ToolCallDelta struct
+aikit: type ToolCallEnd struct
+aikit: type ToolCallError struct
+aikit: type ToolCallGuardrail interface
+aikit: type ToolCallStart struct
+aikit: type ToolChoice string
+aikit: type ToolDeferred interface
+aikit: type ToolEnd struct
+aikit: type ToolInfo struct
+aikit: type ToolOption func(*toolConfig)
+aikit: type ToolOutputSchema interface
+aikit: type ToolResult struct
+aikit: type Toolset struct
+aikit: type TranscribeConfig struct
+aikit: type TranscribeOption func(*TranscribeConfig)
+aikit: type Transcriber interface
+aikit: type Transcript struct
+aikit: type TypedTool[In any, Out any] struct
+aikit: type Usage struct
+aikit: type VectorDoc struct
+aikit: type VectorHit struct
+aikit: type VectorStore interface
+aikit: var ErrContentFiltered error
+aikit: var ErrContextLength error
+aikit: var ErrInsufficientCredits error
+aikit: var ErrInvalidRequest error
+aikit: var ErrOverloaded error
+aikit: var ErrRateLimited error
+aikit: var ErrStopped error
+mcp: const CodeHeaderMismatch untyped int = -32020
+mcp: const CodeInternalError untyped int = -32603
+mcp: const CodeInvalidParams untyped int = -32602
+mcp: const CodeInvalidRequest untyped int = -32600
+mcp: const CodeMethodNotFound untyped int = -32601
+mcp: const CodeParseError untyped int = -32700
+mcp: const CodeUnsupportedProtocol untyped int = -32022
+mcp: const LatestProtocol untyped string = "2026-07-28"
+mcp: field CallResult.Content []Content `json:"content"`
+mcp: field CallResult.IsError bool `json:"isError,omitempty"`
+mcp: field CallResult.Structured encoding/json.RawMessage `json:"structuredContent,omitempty"`
+mcp: field Content.Data string `json:"data,omitempty"`
+mcp: field Content.MIMEType string `json:"mimeType,omitempty"`
+mcp: field Content.Text string `json:"text,omitempty"`
+mcp: field Content.Type string `json:"type"`
+mcp: field Content.URI string `json:"uri,omitempty"`
+mcp: field HTTPError.Body string
+mcp: field HTTPError.StatusCode int
+mcp: field HTTPError.WWWAuthenticate string
+mcp: field InsufficientScopeError.Scope string
+mcp: field Prompt.Args []PromptArg
+mcp: field Prompt.Description string
+mcp: field Prompt.Get func(context.Context, map[string]string) ([]PromptMessage, error)
+mcp: field Prompt.Name string
+mcp: field PromptArg.Description string `json:"description,omitempty"`
+mcp: field PromptArg.Name string `json:"name"`
+mcp: field PromptArg.Required bool `json:"required,omitempty"`
+mcp: field PromptMessage.Role string
+mcp: field PromptMessage.Text string
+mcp: field RPCError.Code int `json:"code"`
+mcp: field RPCError.Data encoding/json.RawMessage `json:"data,omitempty"`
+mcp: field RPCError.Message string `json:"message"`
+mcp: field Resource.Description string
+mcp: field Resource.MIMEType string
+mcp: field Resource.Name string
+mcp: field Resource.Read func(context.Context) ([]byte, error)
+mcp: field Resource.URI string
+mcp: field ResourceContent.Data []byte
+mcp: field ResourceContent.MIMEType string
+mcp: field ResourceContent.URI string
+mcp: field ResourceMetadata.AuthorizationServers []string `json:"authorization_servers,omitempty"`
+mcp: field ResourceMetadata.BearerMethodsSupported []string `json:"bearer_methods_supported,omitempty"`
+mcp: field ResourceMetadata.Resource string `json:"resource"`
+mcp: field ResourceMetadata.ResourceDocumentation string `json:"resource_documentation,omitempty"`
+mcp: field ResourceMetadata.ResourceName string `json:"resource_name,omitempty"`
+mcp: field ResourceMetadata.ScopesSupported []string `json:"scopes_supported,omitempty"`
+mcp: field ResourceTemplate.Description string
+mcp: field ResourceTemplate.MIMEType string
+mcp: field ResourceTemplate.Name string
+mcp: field ResourceTemplate.Read func(context.Context, map[string]string) ([]byte, error)
+mcp: field ResourceTemplate.URITemplate string
+mcp: field ServerInfo.Capabilities encoding/json.RawMessage
+mcp: field ServerInfo.Name string
+mcp: field ServerInfo.Protocol string
+mcp: field ServerInfo.Version string
+mcp: field ToolError.Message string
+mcp: field ToolError.Tool string
+mcp: func Connect(context.Context, io.Reader, io.Writer, ...ClientOption) (*Client, error)
+mcp: func Dial(context.Context, string, ...ClientOption) (*Client, error)
+mcp: func Exec(context.Context, *os/exec.Cmd, ...ClientOption) (*Client, error)
+mcp: func NewServer(string, string, ...ServerOption) *Server
+mcp: func SupportedProtocols() []string
+mcp: func WithAllowedOrigins(...string) ServerOption
+mcp: func WithAuthenticator(func(context.Context, string) (context.Context, error)) ServerOption
+mcp: func WithBearer(func(context.Context) (string, error)) ClientOption
+mcp: func WithClientInfo(string, string) ClientOption
+mcp: func WithHTTPClient(*net/http.Client) ClientOption
+mcp: func WithPrompts(...Prompt) ServerOption
+mcp: func WithProtectedResource(ResourceMetadata) ServerOption
+mcp: func WithProtocolVersion(string) ClientOption
+mcp: func WithResourceTemplates(...ResourceTemplate) ServerOption
+mcp: func WithResources(...Resource) ServerOption
+mcp: func WithTools(...ToolHandler) ServerOption
+mcp: func WithVisible(func(context.Context, string) bool) ServerOption
+mcp: imethod ToolAnnotated.Destructive() bool
+mcp: imethod ToolAnnotated.ReadOnly() bool
+mcp: imethod ToolAuthorizer.Authorize(context.Context) error
+mcp: imethod ToolHandler.Call(context.Context, encoding/json.RawMessage) (encoding/json.RawMessage, error)
+mcp: imethod ToolHandler.Description() string
+mcp: imethod ToolHandler.InputSchema() encoding/json.RawMessage
+mcp: imethod ToolHandler.Name() string
+mcp: imethod ToolOutputSchema.OutputSchema() encoding/json.RawMessage
+mcp: method (*CallResult) Text() string
+mcp: method (*Client) CallTool(context.Context, string, encoding/json.RawMessage) (*CallResult, error)
+mcp: method (*Client) Close() error
+mcp: method (*Client) GetPrompt(context.Context, string, map[string]string) ([]PromptMessage, error)
+mcp: method (*Client) Info() ServerInfo
+mcp: method (*Client) Prompts(context.Context) ([]Prompt, error)
+mcp: method (*Client) ReadResource(context.Context, string) ([]ResourceContent, error)
+mcp: method (*Client) ResourceTemplates(context.Context) ([]ResourceTemplate, error)
+mcp: method (*Client) Resources(context.Context) ([]Resource, error)
+mcp: method (*Client) Tools(context.Context) ([]*RemoteTool, error)
+mcp: method (*HTTPError) Error() string
+mcp: method (*InsufficientScopeError) Error() string
+mcp: method (*RPCError) Error() string
+mcp: method (*RemoteTool) Call(context.Context, encoding/json.RawMessage) (encoding/json.RawMessage, error)
+mcp: method (*RemoteTool) Description() string
+mcp: method (*RemoteTool) Destructive() bool
+mcp: method (*RemoteTool) InputSchema() encoding/json.RawMessage
+mcp: method (*RemoteTool) Name() string
+mcp: method (*RemoteTool) OutputSchema() encoding/json.RawMessage
+mcp: method (*RemoteTool) ReadOnly() bool
+mcp: method (*Server) Handle(context.Context, []byte) []byte
+mcp: method (*Server) Handler() net/http.Handler
+mcp: method (*Server) ProtectedResourceHandler() net/http.Handler
+mcp: method (*Server) ServeStdio(context.Context, io.Reader, io.Writer) error
+mcp: method (*ToolError) Error() string
+mcp: type CallResult struct
+mcp: type Client struct
+mcp: type ClientOption func(*clientConfig)
+mcp: type Content struct
+mcp: type HTTPError struct
+mcp: type InsufficientScopeError struct
+mcp: type Prompt struct
+mcp: type PromptArg struct
+mcp: type PromptMessage struct
+mcp: type RPCError struct
+mcp: type RemoteTool struct
+mcp: type Resource struct
+mcp: type ResourceContent struct
+mcp: type ResourceMetadata struct
+mcp: type ResourceTemplate struct
+mcp: type Server struct
+mcp: type ServerInfo struct
+mcp: type ServerOption func(*Server)
+mcp: type ToolAnnotated interface
+mcp: type ToolAuthorizer interface
+mcp: type ToolError struct
+mcp: type ToolHandler interface
+mcp: type ToolOutputSchema interface
+mcp: var ErrNotFound error

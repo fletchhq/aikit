@@ -1,0 +1,17 @@
+go 1.27
+
+use (
+	.
+	./agent
+	./anthropic
+	./bedrock
+	./converse
+	./gemini
+	./live
+	./mcp
+	./mcp/conformance
+	./nock
+	./obs
+	./openai
+	./vertex
+)
