@@ -49,6 +49,8 @@ fmt.Println(res.Text())
 - [Converse](docs/converse.md): chat-platform bots
 - [MCP](docs/mcp.md): servers, clients, auth, testing
 
+When `github.com/fletchhq/aikit` is in a Fletch app's `go.mod`, `fletch ax sync` and `fletch docs` automatically discover and sync its `docs/` and `skills/`.
+
 Agent skills for these topics are in [`skills/aikit`](skills/aikit/SKILL.md).
 
 ## Stability

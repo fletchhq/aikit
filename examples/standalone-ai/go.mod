@@ -10,10 +10,10 @@ require (
 )
 
 require (
-	github.com/fletchhq/fletch/audit v0.2.1-0.20261205120111-56d7f8f6b13b // indirect
-	github.com/fletchhq/fletch/cli v0.2.1-0.20261205120111-56d7f8f6b13b // indirect
-	github.com/fletchhq/fletch/pubsub v0.2.1-0.20261205120111-56d7f8f6b13b // indirect
-	github.com/fletchhq/fletch/quiver v0.2.1-0.20261205120111-56d7f8f6b13b // indirect
+	github.com/fletchhq/fletch/audit v0.2.1-0.20261205130124-ef193bd5a716 // indirect
+	github.com/fletchhq/fletch/cli v0.2.1-0.20261205130124-ef193bd5a716 // indirect
+	github.com/fletchhq/fletch/pubsub v0.2.1-0.20261205130124-ef193bd5a716 // indirect
+	github.com/fletchhq/fletch/quiver v0.2.1-0.20261205130124-ef193bd5a716 // indirect
 )
 
 replace github.com/fletchhq/aikit => ../..
