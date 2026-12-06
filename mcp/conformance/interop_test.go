@@ -4,9 +4,9 @@ import (
 	"context"
 	"testing"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/mcp"
-	"github.com/fletchhq/aikit/mcp/mcptest"
+	"fletch.page/aikit"
+	"fletch.page/aikit/mcp"
+	"fletch.page/aikit/mcp/mcptest"
 )
 
 // aikit and aikit/mcp share the tool method set without importing each other.

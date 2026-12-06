@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/fletchhq/aikit"
+	"fletch.page/aikit"
 )
 
 func TestStatusError(t *testing.T) {

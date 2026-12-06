@@ -1,6 +1,6 @@
 package ainock
 
-import "github.com/fletchhq/fletch/nock/schema"
+import "fletch.page/nock/schema"
 
 // Tables are the tables Store and Links use. Copy this file into a module's
 // schema.go, or import Tables there, so `fletch db generate` writes their

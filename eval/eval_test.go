@@ -9,9 +9,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/aitest"
-	"github.com/fletchhq/aikit/eval"
+	"fletch.page/aikit"
+	"fletch.page/aikit/aitest"
+	"fletch.page/aikit/eval"
 )
 
 var ctx = context.Background()

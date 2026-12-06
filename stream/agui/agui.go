@@ -13,7 +13,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/fletchhq/aikit"
+	"fletch.page/aikit"
 )
 
 // Sink receives server-sent events. An empty name is a plain data event.

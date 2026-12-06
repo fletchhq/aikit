@@ -7,7 +7,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/fletchhq/aikit"
+	"fletch.page/aikit"
 )
 
 type fakeEmbedder struct{ got []string }

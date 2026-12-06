@@ -9,9 +9,9 @@ import (
 	"iter"
 	"strings"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/internal/wire"
-	"github.com/fletchhq/aikit/schema"
+	"fletch.page/aikit"
+	"fletch.page/aikit/internal/wire"
+	"fletch.page/aikit/schema"
 )
 
 func b64(b []byte) string { return base64.StdEncoding.EncodeToString(b) }

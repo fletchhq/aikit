@@ -14,10 +14,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/agent"
-	"github.com/fletchhq/fletch/quiver"
-	"github.com/fletchhq/fletch/router"
+	"fletch.page/aikit"
+	"fletch.page/aikit/agent"
+	"fletch.page/quiver"
+	"fletch.page/router"
 )
 
 // DefaultPrefix is the route prefix of Mount.

@@ -12,13 +12,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/agent"
-	"github.com/fletchhq/aikit/aitest"
-	"github.com/fletchhq/aikit/converse"
-	"github.com/fletchhq/aikit/converse/conversetest"
-	"github.com/fletchhq/aikit/converse/telegram"
-	"github.com/fletchhq/fletch/quiver"
+	"fletch.page/aikit"
+	"fletch.page/aikit/agent"
+	"fletch.page/aikit/aitest"
+	"fletch.page/aikit/converse"
+	"fletch.page/aikit/converse/conversetest"
+	"fletch.page/aikit/converse/telegram"
+	"fletch.page/quiver"
 )
 
 const token = "123:SECRETTOKEN"

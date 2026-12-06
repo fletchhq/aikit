@@ -1,12 +1,12 @@
-module github.com/fletchhq/aikit/agent
+module fletch.page/aikit/agent
 
 go 1.27
 
 require (
-	github.com/fletchhq/aikit v0.1.0
-	github.com/fletchhq/fletch/audit v0.3.0
-	github.com/fletchhq/fletch/cli v0.3.0
-	github.com/fletchhq/fletch/pubsub v0.3.0
-	github.com/fletchhq/fletch/quiver v0.3.0
-	github.com/fletchhq/fletch/router v0.3.0
+	fletch.page/aikit v0.2.0
+	fletch.page/audit v0.5.0
+	fletch.page/cli v0.5.0
+	fletch.page/pubsub v0.5.0
+	fletch.page/quiver v0.5.0
+	fletch.page/router v0.5.0
 )

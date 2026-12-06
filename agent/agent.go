@@ -18,9 +18,9 @@ import (
 	"iter"
 	"slices"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/fletch/audit"
-	"github.com/fletchhq/fletch/pubsub"
+	"fletch.page/aikit"
+	"fletch.page/audit"
+	"fletch.page/pubsub"
 )
 
 // DefaultMaxSteps caps the model calls of a turn unless WithMaxSteps is set.

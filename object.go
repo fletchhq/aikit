@@ -7,7 +7,7 @@ import (
 	"iter"
 	"strings"
 
-	"github.com/fletchhq/aikit/schema"
+	"fletch.page/aikit/schema"
 )
 
 // GenerateObject asks the model for JSON matching T's schema, validates the

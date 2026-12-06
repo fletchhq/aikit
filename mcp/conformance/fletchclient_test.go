@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/fletchhq/aikit/mcp"
+	"fletch.page/aikit/mcp"
 	sdk "github.com/modelcontextprotocol/go-sdk/mcp"
 )
 

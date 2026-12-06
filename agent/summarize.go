@@ -8,7 +8,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/fletchhq/aikit"
+	"fletch.page/aikit"
 )
 
 const summarizeSystem = "Summarize the conversation below for the assistant that continues it. Keep names, numbers, decisions, open questions, and what tools returned. Write plain prose, at most 300 words."

@@ -13,10 +13,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/fletch/nock"
-	"github.com/fletchhq/fletch/nock/diff"
-	"github.com/fletchhq/fletch/nock/schema"
+	"fletch.page/aikit"
+	"fletch.page/nock"
+	"fletch.page/nock/diff"
+	"fletch.page/nock/schema"
 )
 
 // VectorTable declares ai_vectors for embeddings of dim values: pgvector

@@ -10,13 +10,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/agent"
-	"github.com/fletchhq/aikit/aitest"
-	"github.com/fletchhq/fletch/audit"
-	"github.com/fletchhq/fletch/cli"
-	"github.com/fletchhq/fletch/pubsub"
-	"github.com/fletchhq/fletch/quiver"
+	"fletch.page/aikit"
+	"fletch.page/aikit/agent"
+	"fletch.page/aikit/aitest"
+	"fletch.page/audit"
+	"fletch.page/cli"
+	"fletch.page/pubsub"
+	"fletch.page/quiver"
 )
 
 type payIn struct {

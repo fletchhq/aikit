@@ -18,8 +18,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/fletchhq/aikit/converse"
-	"github.com/fletchhq/fletch/quiver"
+	"fletch.page/aikit/converse"
+	"fletch.page/quiver"
 )
 
 // Platform is the platform name of Fake and Incoming.

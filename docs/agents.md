@@ -2,10 +2,10 @@
 
 aikit splits stateful agent execution into four composable packages:
 
-- `github.com/fletchhq/aikit/agent`: agent runtime, durable threads, human-in-the-loop approvals, Quiver background turns, PubSub fan-out, audit hooks, and a CLI REPL. Depends only on `aikit` and Fletch's stdlib-only leaf modules (`quiver`, `pubsub`, `router`, `audit`, `cli`).
-- `github.com/fletchhq/aikit/nock` (package `ainock`): SQLite and Postgres persistence for threads, messages, turns, run events, and approvals.
-- `github.com/fletchhq/aikit/agent/web`: HTTP and SSE handler supporting Vercel AI SDK `useChat` (`web.Vercel`) and AG-UI (`web.AGUI`).
-- `github.com/fletchhq/aikit/live` (package `ailive`): zero-Node Crest and Live chat UI with strict CSP compliance.
+- `fletch.page/aikit/agent`: agent runtime, durable threads, human-in-the-loop approvals, Quiver background turns, PubSub fan-out, audit hooks, and a CLI REPL. Depends only on `aikit` and Fletch's stdlib-only leaf modules (`quiver`, `pubsub`, `router`, `audit`, `cli`).
+- `fletch.page/aikit/nock` (package `ainock`): SQLite and Postgres persistence for threads, messages, turns, run events, and approvals.
+- `fletch.page/aikit/agent/web`: HTTP and SSE handler supporting Vercel AI SDK `useChat` (`web.Vercel`) and AG-UI (`web.AGUI`).
+- `fletch.page/aikit/live` (package `ailive`): zero-Node Crest and Live chat UI with strict CSP compliance.
 
 ## Defining an agent (`aikit/agent`)
 
@@ -110,7 +110,7 @@ When `agent.WithAudit(recorder)` is configured, the runtime records these event 
 
 ## Persistence with Nock (`aikit/nock`)
 
-`github.com/fletchhq/aikit/nock` (package `ainock`) backs `ThreadStore` and `EventLog` on SQLite and Postgres using five tables: `ai_threads`, `ai_messages`, `ai_turns`, `ai_turn_events`, and `ai_approvals`.
+`fletch.page/aikit/nock` (package `ainock`) backs `ThreadStore` and `EventLog` on SQLite and Postgres using five tables: `ai_threads`, `ai_messages`, `ai_turns`, `ai_turn_events`, and `ai_approvals`.
 
 ```go
 store := ainock.Store(db)
@@ -124,7 +124,7 @@ Manage the schema in one of three ways:
 
 ## HTTP streaming endpoints (`aikit/agent/web`)
 
-`github.com/fletchhq/aikit/agent/web` exposes an agent over HTTP and SSE via `web.Handler(a, opts...)`. It defaults to `web.Vercel` (Vercel AI SDK `useChat`) and also supports `web.AGUI`.
+`fletch.page/aikit/agent/web` exposes an agent over HTTP and SSE via `web.Handler(a, opts...)`. It defaults to `web.Vercel` (Vercel AI SDK `useChat`) and also supports `web.AGUI`.
 
 Mount the handler under a path prefix with `http.StripPrefix`:
 
@@ -147,7 +147,7 @@ Available options: `web.WithAuthorize`, `web.WithThreadAccess`, and `web.WithShu
 
 ## Zero-Node chat UI (`aikit/live`)
 
-`github.com/fletchhq/aikit/live` (package `ailive`) provides a server-rendered Crest and Live chat interface with no Node toolchain.
+`fletch.page/aikit/live` (package `ailive`) provides a server-rendered Crest and Live chat interface with no Node toolchain.
 
 ```go
 chatHandler := live.New(

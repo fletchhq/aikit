@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/fletchhq/aikit/mcp"
+	"fletch.page/aikit/mcp"
 )
 
 type httpReply struct {

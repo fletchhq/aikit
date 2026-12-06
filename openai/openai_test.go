@@ -13,9 +13,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/aitest"
-	"github.com/fletchhq/aikit/openai"
+	"fletch.page/aikit"
+	"fletch.page/aikit/aitest"
+	"fletch.page/aikit/openai"
 )
 
 var ctx = context.Background()

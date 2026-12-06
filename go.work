@@ -17,17 +17,17 @@ use (
 )
 
 replace (
-	github.com/fletchhq/aikit v0.1.0 => .
-	github.com/fletchhq/aikit/agent v0.1.0 => ./agent
-	github.com/fletchhq/aikit/anthropic v0.1.0 => ./anthropic
-	github.com/fletchhq/aikit/bedrock v0.1.0 => ./bedrock
-	github.com/fletchhq/aikit/converse v0.1.0 => ./converse
-	github.com/fletchhq/aikit/gemini v0.1.0 => ./gemini
-	github.com/fletchhq/aikit/live v0.1.0 => ./live
-	github.com/fletchhq/aikit/mcp v0.1.0 => ./mcp
-	github.com/fletchhq/aikit/mcp/conformance v0.1.0 => ./mcp/conformance
-	github.com/fletchhq/aikit/nock v0.1.0 => ./nock
-	github.com/fletchhq/aikit/obs v0.1.0 => ./obs
-	github.com/fletchhq/aikit/openai v0.1.0 => ./openai
-	github.com/fletchhq/aikit/vertex v0.1.0 => ./vertex
+	fletch.page/aikit v0.2.0 => .
+	fletch.page/aikit/agent v0.2.0 => ./agent
+	fletch.page/aikit/anthropic v0.2.0 => ./anthropic
+	fletch.page/aikit/bedrock v0.2.0 => ./bedrock
+	fletch.page/aikit/converse v0.2.0 => ./converse
+	fletch.page/aikit/gemini v0.2.0 => ./gemini
+	fletch.page/aikit/live v0.2.0 => ./live
+	fletch.page/aikit/mcp v0.2.0 => ./mcp
+	fletch.page/aikit/mcp/conformance v0.2.0 => ./mcp/conformance
+	fletch.page/aikit/nock v0.2.0 => ./nock
+	fletch.page/aikit/obs v0.2.0 => ./obs
+	fletch.page/aikit/openai v0.2.0 => ./openai
+	fletch.page/aikit/vertex v0.2.0 => ./vertex
 )

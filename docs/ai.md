@@ -4,21 +4,21 @@ aikit provides text generation, streaming, structured output, tool calling, midd
 
 ## Module Layout
 
-Core `github.com/fletchhq/aikit` is a stdlib-only module. Import it in any Go program, with or without Fletch.
+Core `fletch.page/aikit` is a stdlib-only module. Import it in any Go program, with or without Fletch.
 
 Provider drivers and adapters live in separate modules so your binary only pulls in what you call:
 
 | Module | Purpose |
 | --- | --- |
-| `github.com/fletchhq/aikit` | Core interfaces, generation, streaming, tools, errors, failover, middleware |
-| `github.com/fletchhq/aikit/schema` | Reflection-cached JSON Schema generation from Go struct tags |
-| `github.com/fletchhq/aikit/openai` | OpenAI Responses API, OpenAI-compatible endpoints, Azure OpenAI, embeddings, images, speech, transcription |
-| `github.com/fletchhq/aikit/anthropic` | Anthropic Messages API, prompt caching, extended thinking, hosted tools |
-| `github.com/fletchhq/aikit/gemini` | Gemini Generative Language API, `responseSchema`, Google Search grounding, embeddings |
-| `github.com/fletchhq/aikit/stream/vercel` | Vercel AI SDK stream encoder |
-| `github.com/fletchhq/aikit/airec` | In-memory observer ring buffer for the Dev Dashboard AI panel |
-| `github.com/fletchhq/aikit/aitest` | Deterministic fake models, assertions, HTTP cassettes, contract tests |
-| `github.com/fletchhq/aikit/obs` | OpenTelemetry GenAI spans, Prometheus metrics, PHI redaction |
+| `fletch.page/aikit` | Core interfaces, generation, streaming, tools, errors, failover, middleware |
+| `fletch.page/aikit/schema` | Reflection-cached JSON Schema generation from Go struct tags |
+| `fletch.page/aikit/openai` | OpenAI Responses API, OpenAI-compatible endpoints, Azure OpenAI, embeddings, images, speech, transcription |
+| `fletch.page/aikit/anthropic` | Anthropic Messages API, prompt caching, extended thinking, hosted tools |
+| `fletch.page/aikit/gemini` | Gemini Generative Language API, `responseSchema`, Google Search grounding, embeddings |
+| `fletch.page/aikit/stream/vercel` | Vercel AI SDK stream encoder |
+| `fletch.page/aikit/airec` | In-memory observer ring buffer for the Dev Dashboard AI panel |
+| `fletch.page/aikit/aitest` | Deterministic fake models, assertions, HTTP cassettes, contract tests |
+| `fletch.page/aikit/obs` | OpenTelemetry GenAI spans, Prometheus metrics, PHI redaction |
 
 All three provider modules talk directly to vendor APIs over Go's `net/http` with zero third-party SDK dependencies.
 
@@ -245,7 +245,7 @@ res, err := aikit.GenerateText(ctx, model, msgs,
 
 ## Observability and Dev Dashboard
 
-`github.com/fletchhq/aikit/obs` is the only aikit module that imports OpenTelemetry. Create an observer with `obs.NewObserver(tp, opts ...obs.Option)` and pass it with `aikit.WithObserver`:
+`fletch.page/aikit/obs` is the only aikit module that imports OpenTelemetry. Create an observer with `obs.NewObserver(tp, opts ...obs.Option)` and pass it with `aikit.WithObserver`:
 
 - Emits OTel GenAI semantic convention spans on `tp` (the global provider when `tp` is nil): a run span, a `chat <model>` client span per model call, and an `execute_tool <name>` span per tool call.
 - Counts tokens, steps, tool calls, failovers, guardrail trips, approvals, and stops in Prometheus metrics when given `obs.WithMetrics(m)`. A `*obs.Metrics` from `obs.NewMetrics()` is an `http.Handler`; `m.WriteTo(w)` appends the same text to another exposition.
@@ -261,7 +261,7 @@ mux.Handle("GET /metrics", metrics)
 res, err := aikit.GenerateText(ctx, model, prompt, aikit.WithObserver(observer))
 ```
 
-To inspect live calls in the [Fletch](https://github.com/fletchhq/fletch) Dev Dashboard, record runs with `airec.New(n, opts ...airec.Option)` from `github.com/fletchhq/aikit/airec`, which keeps the last `n` runs. A `*airec.Recorder` is an `aikit.Observer`: pass it with `aikit.WithObserver(rec)`. Register its `Panel` and `Action` methods as the panel with ID `ai`, and the dashboard draws runs, steps, tokens, tool input and output, and approvals. `airec.WithPricing(p)` adds a cost column.
+To inspect live calls in the [Fletch](https://github.com/fletchhq/fletch) Dev Dashboard, record runs with `airec.New(n, opts ...airec.Option)` from `fletch.page/aikit/airec`, which keeps the last `n` runs. A `*airec.Recorder` is an `aikit.Observer`: pass it with `aikit.WithObserver(rec)`. Register its `Panel` and `Action` methods as the panel with ID `ai`, and the dashboard draws runs, steps, tokens, tool input and output, and approvals. `airec.WithPricing(p)` adds a cost column.
 
 `rec.Approver()` returns an `aikit.Approver` for development that waits until you press Approve or Reject in the panel.
 
@@ -280,7 +280,7 @@ app := fletch.New(
 
 ## Frontend Streaming (Vercel AI SDK)
 
-`github.com/fletchhq/aikit/stream/vercel` encodes aikit stream events in the Vercel AI SDK wire format for browser clients. `vercel.NewSink(w)` sets the required response headers (`vercel.Headers`) and `vercel.Encode` writes events until the stream ends, then `[DONE]`. A stream error is sent to the client as an error chunk and also returned. `vercel.WithMessageID(id)` sets the assistant message ID.
+`fletch.page/aikit/stream/vercel` encodes aikit stream events in the Vercel AI SDK wire format for browser clients. `vercel.NewSink(w)` sets the required response headers (`vercel.Headers`) and `vercel.Encode` writes events until the stream ends, then `[DONE]`. A stream error is sent to the client as an error chunk and also returned. `vercel.WithMessageID(id)` sets the assistant message ID.
 
 ```go
 func streamHandler(w http.ResponseWriter, r *http.Request) {
@@ -294,7 +294,7 @@ func streamHandler(w http.ResponseWriter, r *http.Request) {
 
 ### AG-UI (`aikit/stream/agui`)
 
-For CopilotKit and other AG-UI clients, `github.com/fletchhq/aikit/stream/agui` (part of the stdlib-only `aikit` module) encodes an `iter.Seq2[aikit.Event, error]` stream as AG-UI SSE events. Use `agui.Headers` for response headers and `agui.NewSink(w)` to adapt an `http.ResponseWriter` to `agui.Sink`:
+For CopilotKit and other AG-UI clients, `fletch.page/aikit/stream/agui` (part of the stdlib-only `aikit` module) encodes an `iter.Seq2[aikit.Event, error]` stream as AG-UI SSE events. Use `agui.Headers` for response headers and `agui.NewSink(w)` to adapt an `http.ResponseWriter` to `agui.Sink`:
 
 ```go
 err := agui.Encode(
@@ -307,7 +307,7 @@ err := agui.Encode(
 
 ## Testing
 
-`github.com/fletchhq/aikit/aitest` gives you deterministic unit tests without hitting live APIs:
+`fletch.page/aikit/aitest` gives you deterministic unit tests without hitting live APIs:
 
 - **Scripted fake models:** `aitest.NewModel(replies ...aitest.Reply)` returns an `*aitest.Model` that gives one turn per call. Build replies with `aitest.Text`, `aitest.CallTool(name, args)`, `aitest.Object`, and `aitest.Error`. `aitest.Func` answers from a function and `aitest.Fail(err)` fails every call. `m.As(provider, id)` renames a fake for failover and routing tests.
 - **Assertions:** `aitest.AssertToolCalled(t, m, name, ...aitest.CallMatcher)` with `aitest.ArgsEqual`, and `aitest.AssertPrompted(t, m, ...aitest.PromptMatcher)` with `aitest.Contains`. `m.Requests()` and `m.ToolCalls()` expose what the fake saw.
@@ -338,7 +338,7 @@ func TestOrderSupport(t *testing.T) {
 
 ### AWS Bedrock (`aikit/bedrock`)
 
-`github.com/fletchhq/aikit/bedrock` calls the AWS SDK v2 Bedrock Runtime `Converse` and `ConverseStream` APIs with standard SigV4 signing:
+`fletch.page/aikit/bedrock` calls the AWS SDK v2 Bedrock Runtime `Converse` and `ConverseStream` APIs with standard SigV4 signing:
 
 ```go
 cfg, err := config.LoadDefaultConfig(ctx)
@@ -352,7 +352,7 @@ Read `modelID` from app configuration rather than hard-coding model identifiers.
 
 ### Google Vertex AI (`aikit/vertex`)
 
-`github.com/fletchhq/aikit/vertex` reuses the `aikit/gemini` wire codecs over Google Application Default Credentials OAuth (`vertex.Scope = "https://www.googleapis.com/auth/cloud-platform"`):
+`fletch.page/aikit/vertex` reuses the `aikit/gemini` wire codecs over Google Application Default Credentials OAuth (`vertex.Scope = "https://www.googleapis.com/auth/cloud-platform"`):
 
 ```go
 c, err := vertex.New(ctx, project, location)
@@ -376,7 +376,7 @@ Core `aikit` defines the minimal vector retrieval types:
 
 ### Nock Vector Store (`aikit/nock`)
 
-`github.com/fletchhq/aikit/nock` provides `ainock.Vectors(db, dim)`, an `aikit.VectorStore` implementation backed by the `ai_vectors` table:
+`fletch.page/aikit/nock` provides `ainock.Vectors(db, dim)`, an `aikit.VectorStore` implementation backed by the `ai_vectors` table:
 
 - **Postgres**: stores `vector(dim)` columns with a `pgvector` HNSW index.
 - **SQLite**: stores little-endian float32 blobs and runs a pure-Go exact cosine scan (practical up to roughly 100k vectors per namespace).
@@ -399,7 +399,7 @@ package evals_test
 import (
 	"testing"
 
-	"github.com/fletchhq/aikit/eval"
+	"fletch.page/aikit/eval"
 )
 
 func TestAssistantHelpfulness(t *testing.T) {

@@ -19,9 +19,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/internal/wire"
-	"github.com/fletchhq/aikit/schema"
+	"fletch.page/aikit"
+	"fletch.page/aikit/internal/wire"
+	"fletch.page/aikit/schema"
 )
 
 // DefaultBaseURL is the Gemini API.

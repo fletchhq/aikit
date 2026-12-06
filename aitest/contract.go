@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/fletchhq/aikit"
+	"fletch.page/aikit"
 )
 
 // The ModelContract scenarios. A driver's cassette for each one is

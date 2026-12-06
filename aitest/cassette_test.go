@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/fletchhq/aikit/aitest"
+	"fletch.page/aikit/aitest"
 )
 
 func TestCassetteRecordThenReplay(t *testing.T) {

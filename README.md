@@ -10,23 +10,23 @@ Each driver and runtime is its own module, so a binary pulls in only what it use
 
 | Module | What it is | Dependencies |
 | --- | --- | --- |
-| `github.com/fletchhq/aikit` | Messages, the `Model` contract, tools, structured output, failover, middleware, observers, vectors. Packages `schema`, `stream/vercel`, `stream/agui`, `aitest`, `airec`, `eval` | Standard library only |
-| `github.com/fletchhq/aikit/mcp` | Model Context Protocol server and client over stdio and Streamable HTTP, plus `mcptest` | Standard library only |
-| `github.com/fletchhq/aikit/openai` | OpenAI Responses and Chat Completions, compatible endpoints, Azure OpenAI, embeddings, images, speech | `aikit` |
-| `github.com/fletchhq/aikit/anthropic` | Anthropic Messages API | `aikit` |
-| `github.com/fletchhq/aikit/gemini` | Gemini API | `aikit` |
-| `github.com/fletchhq/aikit/bedrock` | Amazon Bedrock Converse | `aikit`, AWS SDK v2 |
-| `github.com/fletchhq/aikit/vertex` | Gemini on Vertex AI | `aikit`, `aikit/gemini`, `x/oauth2` |
-| `github.com/fletchhq/aikit/obs` | OpenTelemetry GenAI spans, Prometheus metrics, PHI redaction | `aikit`, OpenTelemetry |
-| `github.com/fletchhq/aikit/agent` | Stateful agents, threads, approvals, background turns, HTTP chat endpoints | `aikit`, Fletch `quiver`, `pubsub`, `router`, `audit`, `cli` |
-| `github.com/fletchhq/aikit/nock` | SQLite and Postgres stores for agents, links, and vectors | `aikit/agent`, Fletch `nock` |
-| `github.com/fletchhq/aikit/live` | Crest and Live chat views | `aikit/agent`, Fletch `live`, `crest` |
-| `github.com/fletchhq/aikit/converse` | Slack, GitHub, Telegram, and web chat bots | `aikit/agent`, Fletch `quiver`, `router` |
+| `fletch.page/aikit` | Messages, the `Model` contract, tools, structured output, failover, middleware, observers, vectors. Packages `schema`, `stream/vercel`, `stream/agui`, `aitest`, `airec`, `eval` | Standard library only |
+| `fletch.page/aikit/mcp` | Model Context Protocol server and client over stdio and Streamable HTTP, plus `mcptest` | Standard library only |
+| `fletch.page/aikit/openai` | OpenAI Responses and Chat Completions, compatible endpoints, Azure OpenAI, embeddings, images, speech | `aikit` |
+| `fletch.page/aikit/anthropic` | Anthropic Messages API | `aikit` |
+| `fletch.page/aikit/gemini` | Gemini API | `aikit` |
+| `fletch.page/aikit/bedrock` | Amazon Bedrock Converse | `aikit`, AWS SDK v2 |
+| `fletch.page/aikit/vertex` | Gemini on Vertex AI | `aikit`, `aikit/gemini`, `x/oauth2` |
+| `fletch.page/aikit/obs` | OpenTelemetry GenAI spans, Prometheus metrics, PHI redaction | `aikit`, OpenTelemetry |
+| `fletch.page/aikit/agent` | Stateful agents, threads, approvals, background turns, HTTP chat endpoints | `aikit`, Fletch `quiver`, `pubsub`, `router`, `audit`, `cli` |
+| `fletch.page/aikit/nock` | SQLite and Postgres stores for agents, links, and vectors | `aikit/agent`, Fletch `nock` |
+| `fletch.page/aikit/live` | Crest and Live chat views | `aikit/agent`, Fletch `live`, `crest` |
+| `fletch.page/aikit/converse` | Slack, GitHub, Telegram, and web chat bots | `aikit/agent`, Fletch `quiver`, `router` |
 
 ## Quick start
 
 ```sh
-go get github.com/fletchhq/aikit github.com/fletchhq/aikit/openai
+go get fletch.page/aikit fletch.page/aikit/openai
 ```
 
 ```go
@@ -49,7 +49,7 @@ fmt.Println(res.Text())
 - [Converse](docs/converse.md): chat-platform bots
 - [MCP](docs/mcp.md): servers, clients, auth, testing
 
-When `github.com/fletchhq/aikit` is in a Fletch app's `go.mod`, `fletch ax sync` and `fletch docs` automatically discover and sync its `docs/` and `skills/`.
+When `fletch.page/aikit` is in a Fletch app's `go.mod`, `fletch ax sync` and `fletch docs` automatically discover and sync its `docs/` and `skills/`.
 
 Agent skills for these topics are in [`skills/aikit`](skills/aikit/SKILL.md).
 

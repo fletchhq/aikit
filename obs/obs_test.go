@@ -8,9 +8,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/aitest"
-	"github.com/fletchhq/aikit/obs"
+	"fletch.page/aikit"
+	"fletch.page/aikit/aitest"
+	"fletch.page/aikit/obs"
 	"go.opentelemetry.io/otel/codes"
 	sdktrace "go.opentelemetry.io/otel/sdk/trace"
 	"go.opentelemetry.io/otel/sdk/trace/tracetest"

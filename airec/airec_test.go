@@ -9,9 +9,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/airec"
-	"github.com/fletchhq/aikit/aitest"
+	"fletch.page/aikit"
+	"fletch.page/aikit/airec"
+	"fletch.page/aikit/aitest"
 )
 
 type panel struct {

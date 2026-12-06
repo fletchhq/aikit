@@ -1,10 +1,10 @@
-module github.com/fletchhq/aikit/vertex
+module fletch.page/aikit/vertex
 
 go 1.27
 
 require (
-	github.com/fletchhq/aikit v0.1.0
-	github.com/fletchhq/aikit/gemini v0.1.0
+	fletch.page/aikit v0.2.0
+	fletch.page/aikit/gemini v0.2.0
 	golang.org/x/oauth2 v0.38.0
 )
 

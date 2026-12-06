@@ -1,21 +1,21 @@
-module github.com/fletchhq/aikit/nock
+module fletch.page/aikit/nock
 
 go 1.27
 
 require (
-	github.com/fletchhq/aikit v0.1.0
-	github.com/fletchhq/aikit/agent v0.1.0
-	github.com/fletchhq/fletch/nock v0.3.0
+	fletch.page/aikit v0.2.0
+	fletch.page/aikit/agent v0.2.0
+	fletch.page/nock v0.5.0
 	github.com/jackc/pgx/v5 v5.13.0
 	modernc.org/sqlite v1.64.0
 )
 
 require (
+	fletch.page/audit v0.5.0 // indirect
+	fletch.page/cli v0.5.0 // indirect
+	fletch.page/pubsub v0.5.0 // indirect
+	fletch.page/quiver v0.5.0 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
-	github.com/fletchhq/fletch/audit v0.3.0 // indirect
-	github.com/fletchhq/fletch/cli v0.3.0 // indirect
-	github.com/fletchhq/fletch/pubsub v0.3.0 // indirect
-	github.com/fletchhq/fletch/quiver v0.3.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/jackc/pgpassfile v1.0.0 // indirect
 	github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 // indirect

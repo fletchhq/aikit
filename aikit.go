@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/fletchhq/aikit/schema"
+	"fletch.page/aikit/schema"
 )
 
 // Model is one model of one provider.

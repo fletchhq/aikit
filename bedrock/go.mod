@@ -1,13 +1,13 @@
-module github.com/fletchhq/aikit/bedrock
+module fletch.page/aikit/bedrock
 
 go 1.27
 
 require (
+	fletch.page/aikit v0.2.0
 	github.com/aws/aws-sdk-go-v2 v1.49.0
 	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.29
 	github.com/aws/aws-sdk-go-v2/service/bedrockruntime v1.64.3
 	github.com/aws/smithy-go v1.28.11
-	github.com/fletchhq/aikit v0.1.0
 )
 
 require (

@@ -1,6 +1,6 @@
 # MCP (`aikit/mcp`)
 
-`github.com/fletchhq/aikit/mcp` builds Model Context Protocol servers and clients with only the Go standard library. It has no third-party dependencies and imports no other aikit module, not even the root `aikit`.
+`fletch.page/aikit/mcp` builds Model Context Protocol servers and clients with only the Go standard library. It has no third-party dependencies and imports no other aikit module, not even the root `aikit`.
 
 ## Protocol versions
 
@@ -153,7 +153,7 @@ Match failures with `errors.Is` and `errors.As`:
 
 ## Test with `mcptest`
 
-`github.com/fletchhq/aikit/mcp/mcptest` tests a `*mcp.Server` in process, with no network port:
+`fletch.page/aikit/mcp/mcptest` tests a `*mcp.Server` in process, with no network port:
 
 - `mcptest.NewClient(t, srv, opts...)` returns an `*mcp.Client` wired to `srv` over an in-memory pipe, closed when the test ends.
 - `mcptest.Call(srv, name, args)` calls a tool. The result has `AssertOK(t)`, `AssertToolError(t)`, `AssertRPCError(t, code)`, `AssertContains(t, want)` and `AssertJSON(t, want)`.

@@ -7,7 +7,7 @@ description: "Use when wiring an aikit agent to Slack, GitHub, Telegram, or web 
 
 Read when a change wires an `aikit/agent` to Slack, GitHub, Telegram, or web chat webhooks, or tests a bot with `conversetest`.
 
-`github.com/fletchhq/aikit/converse` connects an `agent.Agent` to chat platforms over webhooks using Quiver ack-then-process execution.
+`fletch.page/aikit/converse` connects an `agent.Agent` to chat platforms over webhooks using Quiver ack-then-process execution.
 
 ## Core Setup
 - Construct: `bot, err := converse.New("support", converse.Agent(a), converse.Connect(web.New(...), slack.New(...)), converse.WithQueue(q), converse.WithStore(ainock.Links(db)))`
@@ -38,8 +38,8 @@ Read when a change wires an `aikit/agent` to Slack, GitHub, Telegram, or web cha
 
 ## Read next
 
-- `docs/converse.md` in `github.com/fletchhq/aikit`
-- `docs/agents.md` in `github.com/fletchhq/aikit`
+- `docs/converse.md` in `fletch.page/aikit`
+- `docs/agents.md` in `fletch.page/aikit`
 
 ## Done when
 

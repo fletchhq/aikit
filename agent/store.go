@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/fletchhq/aikit"
+	"fletch.page/aikit"
 )
 
 // Errors of stores and turns. Match them with errors.Is.

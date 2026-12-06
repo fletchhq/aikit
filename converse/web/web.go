@@ -19,8 +19,8 @@ import (
 	"strconv"
 	"sync"
 
-	"github.com/fletchhq/aikit/converse"
-	"github.com/fletchhq/fletch/router/webhook"
+	"fletch.page/aikit/converse"
+	"fletch.page/router/webhook"
 )
 
 // Platform is the connector's name.

@@ -3,7 +3,7 @@ package ainock
 import (
 	"context"
 
-	"github.com/fletchhq/fletch/nock"
+	"fletch.page/nock"
 )
 
 // LinkStore keeps Converse's links in converse_links: platform threads to

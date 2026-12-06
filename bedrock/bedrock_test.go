@@ -16,9 +16,9 @@ import (
 	"github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream"
 	"github.com/aws/aws-sdk-go-v2/service/bedrockruntime"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/aitest"
-	"github.com/fletchhq/aikit/bedrock"
+	"fletch.page/aikit"
+	"fletch.page/aikit/aitest"
+	"fletch.page/aikit/bedrock"
 )
 
 const modelID = "anthropic.claude-test-v1"

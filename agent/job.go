@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/fletch/quiver"
+	"fletch.page/aikit"
+	"fletch.page/quiver"
 )
 
 // RunJobTimeout bounds one attempt of a RunJob unless the enqueue sets

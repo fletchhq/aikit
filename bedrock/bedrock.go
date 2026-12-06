@@ -24,8 +24,8 @@ import (
 	"github.com/aws/aws-sdk-go-v2/service/bedrockruntime/types"
 	"github.com/aws/smithy-go"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/internal/wire"
+	"fletch.page/aikit"
+	"fletch.page/aikit/internal/wire"
 )
 
 // Provider is the provider name of Bedrock models.

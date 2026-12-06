@@ -14,8 +14,8 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/fletchhq/aikit/mcp"
-	"github.com/fletchhq/aikit/mcp/mcptest"
+	"fletch.page/aikit/mcp"
+	"fletch.page/aikit/mcp/mcptest"
 )
 
 func TestMain(m *testing.M) {

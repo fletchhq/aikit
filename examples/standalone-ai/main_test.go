@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/fletchhq/aikit/aitest"
+	"fletch.page/aikit/aitest"
 )
 
 var fixed = func() time.Time { return time.Date(2026, 12, 5, 12, 0, 0, 0, time.UTC) }

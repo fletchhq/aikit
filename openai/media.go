@@ -11,8 +11,8 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/internal/wire"
+	"fletch.page/aikit"
+	"fletch.page/aikit/internal/wire"
 )
 
 // EmbeddingModel returns an aikit.Embedder for model id, such as

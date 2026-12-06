@@ -26,11 +26,11 @@ import (
 	"strconv"
 	"sync"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/agent"
-	"github.com/fletchhq/aikit/stream/agui"
-	"github.com/fletchhq/aikit/stream/vercel"
-	"github.com/fletchhq/fletch/router"
+	"fletch.page/aikit"
+	"fletch.page/aikit/agent"
+	"fletch.page/aikit/stream/agui"
+	"fletch.page/aikit/stream/vercel"
+	"fletch.page/router"
 )
 
 // Option configures Handler.

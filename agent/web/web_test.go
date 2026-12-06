@@ -13,10 +13,10 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/agent"
-	"github.com/fletchhq/aikit/agent/web"
-	"github.com/fletchhq/aikit/aitest"
+	"fletch.page/aikit"
+	"fletch.page/aikit/agent"
+	"fletch.page/aikit/agent/web"
+	"fletch.page/aikit/aitest"
 )
 
 type syncBuffer struct {

@@ -26,7 +26,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/fletchhq/aikit"
+	"fletch.page/aikit"
 )
 
 // ReportDirEnv names the environment variable that holds the directory Run

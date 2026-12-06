@@ -12,7 +12,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/fletchhq/aikit"
+	"fletch.page/aikit"
 )
 
 // Reply is one scripted answer, or part of one: text, tool calls, or an

@@ -1,6 +1,6 @@
 # Converse (`aikit/converse`)
 
-`github.com/fletchhq/aikit/converse` connects an `agent.Agent` to chat platforms over HTTP webhooks. Incoming messages are acknowledged immediately and processed on a Quiver queue, with optional identity linking and tool-approval workflows shared across connectors.
+`fletch.page/aikit/converse` connects an `agent.Agent` to chat platforms over HTTP webhooks. Incoming messages are acknowledged immediately and processed on a Quiver queue, with optional identity linking and tool-approval workflows shared across connectors.
 
 ## Wiring a Bot
 
@@ -115,7 +115,7 @@ Tool approvals work across all connectors:
 
 ## Testing (`aikit/converse/conversetest`)
 
-`github.com/fletchhq/aikit/converse/conversetest` drives the full webhook-to-Quiver-to-reply loop in unit tests without hitting external APIs:
+`fletch.page/aikit/converse/conversetest` drives the full webhook-to-Quiver-to-reply loop in unit tests without hitting external APIs:
 
 ```go
 fake := conversetest.Fake()

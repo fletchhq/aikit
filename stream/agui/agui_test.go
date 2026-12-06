@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/aitest"
-	"github.com/fletchhq/aikit/stream/agui"
+	"fletch.page/aikit"
+	"fletch.page/aikit/aitest"
+	"fletch.page/aikit/stream/agui"
 )
 
 type sink struct{ lines []string }

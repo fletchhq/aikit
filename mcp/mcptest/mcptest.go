@@ -15,7 +15,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/fletchhq/aikit/mcp"
+	"fletch.page/aikit/mcp"
 )
 
 // NewClient connects an mcp.Client to srv over an in-memory stdio pipe.

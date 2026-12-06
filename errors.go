@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/fletchhq/aikit/schema"
+	"fletch.page/aikit/schema"
 )
 
 // The error classes every driver maps provider errors to. Match them with

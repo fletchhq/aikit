@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"iter"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/fletch/audit"
+	"fletch.page/aikit"
+	"fletch.page/audit"
 )
 
 // turnRun executes one run of a turn: from Resume, or a Run, Stream, or

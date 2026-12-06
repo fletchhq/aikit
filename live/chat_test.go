@@ -15,15 +15,15 @@ import (
 	"testing"
 	"time"
 
+	"fletch.page/aikit"
+	"fletch.page/aikit/agent"
+	"fletch.page/aikit/aitest"
+	ailive "fletch.page/aikit/live"
+	"fletch.page/live"
+	"fletch.page/live/client"
+	"fletch.page/pubsub"
+	"fletch.page/quiver"
 	"github.com/coder/websocket"
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/agent"
-	"github.com/fletchhq/aikit/aitest"
-	ailive "github.com/fletchhq/aikit/live"
-	"github.com/fletchhq/fletch/live"
-	"github.com/fletchhq/fletch/live/client"
-	"github.com/fletchhq/fletch/pubsub"
-	"github.com/fletchhq/fletch/quiver"
 )
 
 const nonce = "n0nce"
@@ -381,13 +381,14 @@ func recoverFrame(t *testing.T, p *page, user, thread string) string {
 	ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
 	defer cancel()
 	h := http.Header{"X-User": {user}}
+	fp := p.get("", h).fp
 	ws, _, err := websocket.Dial(ctx, "ws"+strings.TrimPrefix(p.srv.URL, "http")+"/chat", &websocket.DialOptions{HTTPHeader: h})
 	if err != nil {
 		t.Fatal(err)
 	}
 	t.Cleanup(func() { _ = ws.CloseNow() })
 	c := &conn{t: t, ws: ws}
-	c.send(map[string]any{"t": "join", "sid": "expired-sid", "fp": "x", "form": map[string]any{"thread": thread}})
+	c.send(map[string]any{"t": "join", "sid": "expired-sid", "fp": fp, "form": map[string]any{"thread": thread}})
 	return c.recv()
 }
 

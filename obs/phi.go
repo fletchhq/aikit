@@ -4,7 +4,7 @@ import (
 	"context"
 	"regexp"
 
-	"github.com/fletchhq/aikit"
+	"fletch.page/aikit"
 )
 
 // RedactedText replaces sensitive values in span attributes.

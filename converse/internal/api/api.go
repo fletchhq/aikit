@@ -13,7 +13,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/fletchhq/aikit/converse"
+	"fletch.page/aikit/converse"
 )
 
 // DefaultRetryAfter is the wait when a rate-limited answer names none.

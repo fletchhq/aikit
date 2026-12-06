@@ -18,10 +18,10 @@ import (
 	"iter"
 	"time"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/agent"
-	"github.com/fletchhq/fletch/nock"
-	"github.com/fletchhq/fletch/nock/diff"
+	"fletch.page/aikit"
+	"fletch.page/aikit/agent"
+	"fletch.page/nock"
+	"fletch.page/nock/diff"
 )
 
 // SchemaSource is schema.go, for scaffolds that copy the table

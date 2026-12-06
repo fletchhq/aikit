@@ -11,8 +11,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/aitest"
+	"fletch.page/aikit"
+	"fletch.page/aikit/aitest"
 )
 
 var ctx = context.Background()

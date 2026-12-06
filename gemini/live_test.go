@@ -7,8 +7,8 @@ import (
 	"os"
 	"testing"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/gemini"
+	"fletch.page/aikit"
+	"fletch.page/aikit/gemini"
 )
 
 // TestLiveSmoke calls the real API: go test -tags live with GEMINI_API_KEY

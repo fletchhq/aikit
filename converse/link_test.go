@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/fletchhq/aikit/converse"
+	"fletch.page/aikit/converse"
 )
 
 func TestLinkerSignsAndVerifies(t *testing.T) {

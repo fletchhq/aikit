@@ -16,10 +16,10 @@ import (
 	"os"
 	"time"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/agent"
-	"github.com/fletchhq/aikit/mcp"
-	"github.com/fletchhq/aikit/openai"
+	"fletch.page/aikit"
+	"fletch.page/aikit/agent"
+	"fletch.page/aikit/mcp"
+	"fletch.page/aikit/openai"
 )
 
 type timeIn struct {

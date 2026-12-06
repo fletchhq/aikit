@@ -6,7 +6,7 @@ import (
 	"sync"
 	"testing"
 
-	ainock "github.com/fletchhq/aikit/nock"
+	ainock "fletch.page/aikit/nock"
 )
 
 // linkStore is converse.LinkStore, restated so this module need not

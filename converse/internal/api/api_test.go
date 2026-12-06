@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/fletchhq/aikit/converse"
-	"github.com/fletchhq/aikit/converse/internal/api"
+	"fletch.page/aikit/converse"
+	"fletch.page/aikit/converse/internal/api"
 )
 
 func TestCallRateLimits(t *testing.T) {

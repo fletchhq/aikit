@@ -9,7 +9,7 @@ Read when a change builds or connects to an MCP server with `aikit/mcp`.
 
 ## Rules
 
-- `github.com/fletchhq/aikit/mcp` is a stdlib-only module that imports no other aikit module, not even the root `aikit`. Keep it that way.
+- `fletch.page/aikit/mcp` is a stdlib-only module that imports no other aikit module, not even the root `aikit`. Keep it that way.
 - Pass `aikit.NewTool[In, Out]` tools straight to `mcp.WithTools`, and `(*mcp.Client).Tools(ctx)` straight to `aikit.WithTools`. Do not write adapters.
 - Leave protocol negotiation alone (`mcp.LatestProtocol` is `"2026-07-28"`, with fallback to `"2025-11-25"`, `"2025-06-18"` and `"2025-03-26"`). Pin with `mcp.WithProtocolVersion` only for a peer that cannot negotiate.
 - Mount the HTTP handler at `/mcp` with `mux.Handle("/mcp", srv.Handler())`; on a Fletch router use `r.Mount("/mcp", srv.Handler())`, not `r.Handle`, which needs a method. Put it behind auth middleware (in a Fletch app, `auth/apikey`, `auth/oidc`, `auth/jwt` or `auth/rbac`), or check tokens with `mcp.WithAuthenticator`. Set `mcp.WithAllowedOrigins` on endpoints a browser can reach.
@@ -26,7 +26,7 @@ Read when a change builds or connects to an MCP server with `aikit/mcp`.
 
 ## Docs
 
-- `docs/mcp.md` in `github.com/fletchhq/aikit`
+- `docs/mcp.md` in `fletch.page/aikit`
 - Fletch `docs/cli-and-ax.md` (`fletch docs show cli-and-ax`)
 
 ## Done when

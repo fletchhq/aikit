@@ -5,8 +5,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/fletch/nock"
+	"fletch.page/aikit"
+	"fletch.page/nock"
 )
 
 func TestPostgresVectorQuery(t *testing.T) {

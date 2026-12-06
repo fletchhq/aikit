@@ -10,7 +10,7 @@ import (
 	"iter"
 	"time"
 
-	"github.com/fletchhq/aikit/schema"
+	"fletch.page/aikit/schema"
 )
 
 // GenerateText runs the model on p, running the tools it calls, for up to

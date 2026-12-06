@@ -11,8 +11,8 @@ import (
 	"iter"
 	"strings"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/fletch/cli"
+	"fletch.page/aikit"
+	"fletch.page/cli"
 )
 
 // Commands returns the app commands for agents: `ai chat [agent]`, a

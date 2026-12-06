@@ -1,5 +1,5 @@
-module github.com/fletchhq/aikit/anthropic
+module fletch.page/aikit/anthropic
 
 go 1.27
 
-require github.com/fletchhq/aikit v0.1.0
+require fletch.page/aikit v0.2.0

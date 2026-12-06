@@ -21,7 +21,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/fletchhq/aikit"
+	"fletch.page/aikit"
 )
 
 // Recorder keeps the last n runs. It is safe for concurrent use.

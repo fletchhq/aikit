@@ -1,3 +1,3 @@
-module github.com/fletchhq/aikit
+module fletch.page/aikit
 
 go 1.27

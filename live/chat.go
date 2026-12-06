@@ -27,10 +27,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/agent"
-	"github.com/fletchhq/fletch/crest/slot"
-	"github.com/fletchhq/fletch/live"
+	"fletch.page/aikit"
+	"fletch.page/aikit/agent"
+	"fletch.page/crest/slot"
+	"fletch.page/live"
 )
 
 // DefaultFrame is how long a chat gathers answer text before it renders.

@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/fletchhq/aikit"
-	ainock "github.com/fletchhq/aikit/nock"
-	"github.com/fletchhq/fletch/nock"
+	"fletch.page/aikit"
+	ainock "fletch.page/aikit/nock"
+	"fletch.page/nock"
 )
 
 func TestVectorSQL(t *testing.T) {

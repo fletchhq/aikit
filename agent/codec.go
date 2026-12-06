@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/fletchhq/aikit"
+	"fletch.page/aikit"
 )
 
 // The JSON forms of messages and events, used by stores, event logs, and

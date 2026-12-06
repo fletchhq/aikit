@@ -24,7 +24,7 @@ Read when a change generates text or objects with a model, defines tools, or tes
 
 ## Docs
 
-- `docs/ai.md` in `github.com/fletchhq/aikit`
+- `docs/ai.md` in `fletch.page/aikit`
 
 ## Cloud Provider Drivers
 - `aikit/bedrock`: `cfg, _ := config.LoadDefaultConfig(ctx); m := bedrock.New(bedrockruntime.NewFromConfig(cfg)).Model(modelID)` (AWS SDK v2 Converse/ConverseStream, SigV4, `DefaultMaxTokens = 4096`, `Provider = "bedrock"`). Never hard-code model IDs.

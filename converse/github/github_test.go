@@ -15,8 +15,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/fletchhq/aikit/converse"
-	"github.com/fletchhq/aikit/converse/github"
+	"fletch.page/aikit/converse"
+	"fletch.page/aikit/converse/github"
 )
 
 const secret = "gh-webhook-secret"

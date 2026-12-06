@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/fletchhq/aikit"
+	"fletch.page/aikit"
 )
 
 // CallMatcher checks one tool call.

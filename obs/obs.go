@@ -14,7 +14,7 @@ import (
 	"errors"
 	"time"
 
-	"github.com/fletchhq/aikit"
+	"fletch.page/aikit"
 	"go.opentelemetry.io/otel"
 	"go.opentelemetry.io/otel/attribute"
 	"go.opentelemetry.io/otel/codes"
@@ -22,7 +22,7 @@ import (
 )
 
 // ScopeName is the instrumentation scope of every span obs starts.
-const ScopeName = "github.com/fletchhq/aikit/obs"
+const ScopeName = "fletch.page/aikit/obs"
 
 // Option configures NewObserver.
 type Option func(*observer)

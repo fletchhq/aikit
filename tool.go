@@ -12,7 +12,7 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/fletchhq/aikit/schema"
+	"fletch.page/aikit/schema"
 )
 
 // Tool is a function a model can call. Its method set uses only standard

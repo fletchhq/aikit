@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/fletchhq/aikit/schema"
+	"fletch.page/aikit/schema"
 )
 
 var update = flag.Bool("update", false, "rewrite testdata/validate.golden.json")

@@ -16,8 +16,8 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/internal/wire"
+	"fletch.page/aikit"
+	"fletch.page/aikit/internal/wire"
 )
 
 // DefaultBaseURL is the OpenAI API.

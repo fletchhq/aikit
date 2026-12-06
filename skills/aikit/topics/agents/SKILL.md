@@ -24,8 +24,8 @@ Read when a change builds or configures an `aikit/agent`, `aikit/nock`, `aikit/a
 
 ## Docs
 
-- `docs/agents.md` in `github.com/fletchhq/aikit`
-- `docs/ai.md` in `github.com/fletchhq/aikit`
+- `docs/agents.md` in `fletch.page/aikit`
+- `docs/ai.md` in `fletch.page/aikit`
 - `api_freeze_test.go` and `testdata/api_freeze.txt` (the frozen `aikit` and `aikit/mcp` API)
 
 ## Done when

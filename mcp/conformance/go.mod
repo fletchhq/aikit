@@ -1,10 +1,10 @@
-module github.com/fletchhq/aikit/mcp/conformance
+module fletch.page/aikit/mcp/conformance
 
 go 1.27
 
 require (
-	github.com/fletchhq/aikit v0.1.0
-	github.com/fletchhq/aikit/mcp v0.1.0
+	fletch.page/aikit v0.2.0
+	fletch.page/aikit/mcp v0.2.0
 	github.com/modelcontextprotocol/go-sdk v1.9.0
 )
 

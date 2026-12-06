@@ -8,8 +8,8 @@ import (
 	"iter"
 	"time"
 
-	"github.com/fletchhq/fletch/audit"
-	"github.com/fletchhq/fletch/pubsub"
+	"fletch.page/audit"
+	"fletch.page/pubsub"
 )
 
 // ErrNoEvents is a Watch or Follow on an agent that neither publishes nor

@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/agent"
+	"fletch.page/aikit"
+	"fletch.page/aikit/agent"
 )
 
 // feedEvent is a followed event, or the error that ended following.

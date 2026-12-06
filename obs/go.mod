@@ -1,9 +1,9 @@
-module github.com/fletchhq/aikit/obs
+module fletch.page/aikit/obs
 
 go 1.27
 
 require (
-	github.com/fletchhq/aikit v0.1.0
+	fletch.page/aikit v0.2.0
 	go.opentelemetry.io/otel v1.47.0
 	go.opentelemetry.io/otel/sdk v1.47.0
 	go.opentelemetry.io/otel/trace v1.47.0

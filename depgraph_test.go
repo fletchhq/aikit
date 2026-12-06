@@ -15,8 +15,8 @@ import (
 // versions the go.mod files pin.
 
 const (
-	root   = "github.com/fletchhq/aikit"
-	fletch = "github.com/fletchhq/fletch"
+	root   = "fletch.page/aikit"
+	fletch = "fletch.page"
 )
 
 type listedPkg struct {

@@ -20,9 +20,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/fletchhq/aikit/converse"
-	"github.com/fletchhq/aikit/converse/internal/api"
-	"github.com/fletchhq/fletch/router/webhook"
+	"fletch.page/aikit/converse"
+	"fletch.page/aikit/converse/internal/api"
+	"fletch.page/router/webhook"
 )
 
 // Platform is the connector's name.

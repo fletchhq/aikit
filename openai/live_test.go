@@ -7,8 +7,8 @@ import (
 	"os"
 	"testing"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/openai"
+	"fletch.page/aikit"
+	"fletch.page/aikit/openai"
 )
 
 // TestLiveSmoke calls the real API: go test -tags live with

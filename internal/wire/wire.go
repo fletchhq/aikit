@@ -15,7 +15,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/fletchhq/aikit"
+	"fletch.page/aikit"
 )
 
 // Post sends body as JSON and returns the response. A status of 400 or

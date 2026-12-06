@@ -1,11 +1,11 @@
 ---
 name: aikit
-description: "Use when working in Go code that imports github.com/fletchhq/aikit or a module under it."
+description: "Use when working in Go code that imports fletch.page/aikit or a module under it."
 ---
 
 # aikit
 
-Read when the code imports `github.com/fletchhq/aikit` or a module under it.
+Read when the code imports `fletch.page/aikit` or a module under it.
 
 This skill routes to one topic skill per task. Read the topic that matches the change before editing, and only that one unless the change crosses topics.
 

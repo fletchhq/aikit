@@ -15,9 +15,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/aitest"
-	"github.com/fletchhq/aikit/gemini"
+	"fletch.page/aikit"
+	"fletch.page/aikit/aitest"
+	"fletch.page/aikit/gemini"
 )
 
 var ctx = context.Background()

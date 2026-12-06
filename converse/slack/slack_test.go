@@ -14,13 +14,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/fletchhq/aikit"
-	"github.com/fletchhq/aikit/agent"
-	"github.com/fletchhq/aikit/aitest"
-	"github.com/fletchhq/aikit/converse"
-	"github.com/fletchhq/aikit/converse/conversetest"
-	"github.com/fletchhq/aikit/converse/slack"
-	"github.com/fletchhq/fletch/quiver"
+	"fletch.page/aikit"
+	"fletch.page/aikit/agent"
+	"fletch.page/aikit/aitest"
+	"fletch.page/aikit/converse"
+	"fletch.page/aikit/converse/conversetest"
+	"fletch.page/aikit/converse/slack"
+	"fletch.page/quiver"
 )
 
 const secret = "8f742231b10e8888abcd99yyyzzz85a5"

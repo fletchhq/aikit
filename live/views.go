@@ -1,6 +1,6 @@
 package ailive
 
-import "github.com/fletchhq/fletch/crest"
+import "fletch.page/crest"
 
 // MessageView is one chat message as the components render it.
 type MessageView struct {
